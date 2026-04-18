@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Power</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body id="Signup">
+    <form onsubmit="return validateForm()">
+        <div id="Personal">
+            <h2>Personal Information</h2>
+            <label for="name">Full name</label><br>
+            <span id="nameError" class="error"></span><br>
+            <input type="text" id="name" name="name"><br>
+
+            <label for="bday">Birthdate</label><br>
+            <span id="bdayError" class="error"></span><br>
+            <input type="date" id="bday" name="bday"><br>
+
+            <label>Sex:</label><br>
+            <span id="genderError" class="error"></span><br>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label><br>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </div>
+
+        <div id="Account">
+            <h2>Account Details</h2>
+            <label for="email">Email</label><br>
+            <span id="emailError" class="error"></span><br>
+            <input type="text" id="email" name="email"><br>
+
+            <label for="user">Username</label><br>
+            <span id="userError" class="error"></span><br>
+            <input type="text" id="user" name="user"><br>
+
+            <label for="pass">Password</label><br>
+            <span id="passError" class="error"></span><br>
+            <input type="password" id="pass" name="pass"><br>
+
+            <label for="cnfrmPass">Confirm Password</label><br>
+            <span id="cnfrmPassError" class="error"></span><br>
+            <input type="password" id="cnfrmPass" name="cnfrmPass">
+        </div>
+
+        <div id="Topic">
+            <h2>Topic Questions</h2>
+            <label for="energySource">Which renewable energy source interests you most?</label><br>
+            <span id="energySourceError" class="error"></span><br>
+            <select id="energySource" name="energySource">
+                <option value="solar">Solar</option>
+                <option value="wind">Wind</option>
+                <option value="hydro">Hydro</option>
+                <option value="geothermal">Geothermal</option>
+            </select><br><br>
+
+            <label>Which of the following energy-saving goals are you interested in?</label><br>
+            <span id="goalsError" class="error"></span><br>
+            <input type="checkbox" id="goal1" name="goals" value="reduce">
+            <label for="goal1">Reduce energy use/cost</label><br>
+            <input type="checkbox" id="goal2" name="goals" value="solar">
+            <label for="goal2">Switch to solar</label><br>
+            <input type="checkbox" id="goal3" name="goals" value="efficiency">
+            <label for="goal3">Increase efficiency</label><br><br>
+
+            <label for="monthlyActions">How many energy-saving actions can you commit to this month?</label><br>
+            <span id="monthlyActionsError" class="error"></span><br>
+            <input type="number" id="monthlyActions" name="monthlyActions" min="0"><br><br>
+        </div>
+
+        <button type="submit" id="Submit" class="Signup">Sign up for a greener future!</button>
+        <div id="successMessage" class="success"></div>
+        <a id="navbtn" class="btns" href="index.html">Return to homepage</a>
+    </form>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
